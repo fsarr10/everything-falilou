@@ -87,3 +87,11 @@
 - **Claude Design Skills** (`https://github.com/freshtechbro/claudedesignskills`, MIT) — 22 skills 3D/Animation (Three.js, R3F, Babylon.js, PlayCanvas, A-Frame, PixiJS, Barba.js, Blender→glTF, Spline, Rive, Lottie).
 - **SkillDB** (`npx skilldb search "3d animation"`) — Registre CLI de recherche de skills spécialisés (dont 26 skills 3D : modeling, retopology, rigging, camera, LOD, lighting, Three.js animations).
 - **UI UX Pro Max / Impeccable / Apple Design / 21st.dev** — Déjà intégrés dans `references/packs/design-ui-ux-et-apple.md` (autonome).
+
+
+## Nouvelles ressources dev & shaders (28/12/2026)
+- **Modern Web Guidance (Google Chrome)** (`https://developer.chrome.com/docs/modern-web-guidance`) — 212 guides officiels des standards web modernes (Baseline HTML/CSS/JS, `<dialog>`, Popover, Anchor Positioning, View Transitions, Scroll-Driven Animations).
+- **Paper Shaders** (`https://shaders.paper.design` / `@paper-design/shaders-react`) — Shaders WebGL ultra-rapides sans dépendance (*Liquid Metal*, *Gem Smoke*, *Paper Texture*, *Dithering*, *Halftone Dots*, *Swirl*, *Waves*).
+- **ASO Shots** (`https://github.com/ceorkm/aso-shots`) — Skill open-source pour designer et exporter des screenshots App Store & Google Play en HTML → PNG (18 styles éprouvés).
+- **GitDiagram** (`https://gitdiagram.com`) — Transforme n'importe quel dépôt GitHub en diagramme d'architecture interactif explorable.
+- **Hacking with Flutter** (`https://hackingwithflutter.com`) — Plateforme interactive Dart & Flutter full-stack avec playgrounds intégrés.

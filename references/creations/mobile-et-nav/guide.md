@@ -93,3 +93,24 @@
 - **E-commerce Swatches Quick-View & Radar Map Pin** : sélection de variante couleur instantanée et épingle radar pulsée pour immobilier/livraison.
 - **Split-Flap Mechanical Board, CLI Terminal Demo & Contribution Heatmap** : affichage mécanique d'aéroport, terminal typé pour DevTools, et grille d'activité interactive.
 - **Custom Cursor Magnetic Badge** : pilule contextuelle (« VOIR ↗ ») qui suit le pointeur dans une zone précise (désactivée sur tactile et sous `prefers-reduced-motion`).
+
+
+---
+
+## Screenshots App Store & Google Play qui convertissent (méthode ASO Shots)
+
+Inspiré du skill open-source **ASO Shots** (`github.com/ceorkm/aso-shots`) pour transformer des captures brutes d'application mobile en un set complet prêt pour les stores :
+
+### Workflow en 4 étapes
+1. **Copywriting orienté bénéfice (1 promesse par écran)** :
+   - Slide 1 : promesse principale + écran héros (lisible en 1 seconde sur miniature).
+   - Slides 2–5 : 1 fonctionnalité différenciante par visuel (titre court 3–6 mots + sous-titre optionnel, jamais un paragraphe).
+2. **Proposer 3 directions créatives avant export** :
+   - *Éditorial clair* (fond papier/crème, typo serif/display contrastée, mockup net).
+   - *Sombre premium* (surface profonde, lumière directionnelle, chiffres/badges mis en avant).
+   - *Couleur marque vibrante* (fond signature de l'app, contraste élevé WCAG AA, cadrage dynamique incliné ou débordant).
+3. **Construire le set en HTML/CSS pur** :
+   - Un canvas HTML par slide avec polices chargées, cadre appareil propre (ou capture bord à bord arrondie), badges réels (zéro faux avis ou faux score).
+4. **Exporter en PNG aux dimensions exactes des stores** (via Playwright / Chrome headless `deviceScaleFactor: 1`) :
+   - **Apple App Store (iPhone 6.9" / 6.7")** : `1320 × 2868 px` ou `1290 × 2796 px` (portrait, PNG sans transparence).
+   - **Google Play Store (Téléphone)** : `1080 × 1920 px` (ratio 9:16, PNG/JPEG) + Bannière de présentation `1024 × 500 px`.

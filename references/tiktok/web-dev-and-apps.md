@@ -448,3 +448,9 @@ Claude Code (12), Claude (9), GitHub (6), CSS (5), WhatsApp (4), React (4), Fram
 - Patterns produit 3D montrés : sélecteur de coloris (`Graphite`, `Sand`, `Ice`), comparateur interactif avant/après (`Drag to compare` poussière vs eau IPX6), vue 360° (`Drag to rotate`), sélecteur de taille (`32L`, `24L`, `40L`) et options add-ons.
 - Utilisation de `motionsites.ai` (catalogue de templates 3D & Interactive, MCP, Backgrounds, Studio).
 - **Lien** : https://www.tiktok.com/@codevibes_1/video/7718157504311463190
+
+
+### 28/12/2026 — Modern Web Guidance, Cinematic Documentary & Sites for Developers
+- **@matteocourquin — Google Modern Web Guidance (212 fonctionnalités Baseline)** : https://www.tiktok.com/@matteocourquin/video/7715487425556008214 (intégré dans `references/web/modern-web-guidance/guide.md`).
+- **@nassim.zaidi — Cinematic Skill (MIT) : documentaire narré autonome sur archives Wikimedia** : https://www.tiktok.com/@nassim.zaidi/video/7720690555272891656 (intégré dans `references/modules/video-motion-ads/guide.md`).
+- **@junaid_jamel — Sites for Developers (`aso-shots`, `shaders.paper.design`, `gitdiagram.com`, `hackingwithflutter.com`)** : https://www.tiktok.com/@junaid_jamel/video/7724354387363106100 (intégré dans `references/creations/mobile-et-nav/guide.md` et `references/resources/sites-et-bibliotheques.md`).

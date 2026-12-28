@@ -4,7 +4,8 @@
 
 ## Web & UI/UX (`references/web/`)
 - `references/web/frontend-design/guide.md` — Direction visuelle originale
-- `references/web/frontend-ui-engineering/guide.md` — Construction d'interface
+- `references/web/frontend-ui-engineering/guide.md` — Construction d'interface & 10 détails UX pro
+- `references/web/modern-web-guidance/guide.md` — 212 fonctionnalités web modernes Baseline (Google Chrome)
 - `references/web/no-ai-design-slop/guide.md` — Éviter le rendu « fait par IA »
 - `references/web/audit-ai-design-slop/guide.md` — Critiquer un design existant
 - `references/web/accessibility-engineering/guide.md` — Accessibilité WCAG 2.2 AA
