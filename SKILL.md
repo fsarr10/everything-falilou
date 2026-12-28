@@ -1,0 +1,34 @@
+---
+name: everything-falilou
+description: Boîte à outils portable de Falilou pour web, UI/UX, animations (GSAP, scroll, Three.js), code (plan, tests, debug, revue, sécurité, livraison), créations UI, ECC et veille TikTok. Utiliser pour créer, animer ou vérifier un site, une app ou du code, ou sur « EveryThing Falilou ».
+---
+
+# EveryThing Falilou
+
+## Méthode (stricte)
+1. Répondre dans la langue de l'utilisateur et lire `references/REGLES.md` en priorité (sécurité, WCAG 2.2 AA, `prefers-reduced-motion`, vérification réelle).
+2. **Maximum 3 fichiers ouverts à la fois** : choisir **1 guide principal** dans la table ci-dessous. Pour un sous-guide précis (ex. GSAP React, Git, debug), consulter `references/INDEX.md`.
+3. Les consignes de l'utilisateur et du projet (`AGENTS.md` inclus) passent avant les guides. Aucun téléchargement ni installation automatique (voir `PREREQUIS.md`).
+4. Avant de livrer, vérifier réellement le résultat (tests, lint, rendu desktop/mobile, accessibilité).
+
+## Routage Maître (1 besoin = 1 point d'entrée)
+| Besoin | Guide principal | Complément si nécessaire |
+|---|---|---|
+| **Site, landing page ou design system** | `references/web/frontend-design/guide.md` | `references/modules/ui-ux-pro-max/guide.md` ou `hallmark/guide.md` |
+| **Audit UI / « ça fait IA » (vibecodé)** | `references/modules/anti-vibecode/guide.md` | `references/web/audit-ai-design-slop/guide.md` |
+| **Motion cinématique, GSAP, Lenis & Scroll** | `references/animation/cinematic-gsap-lenis-et-scroll/guide.md` | `references/modules/gsap-toolbox/guide.md` |
+| **Site 3D Walk-In navigable & scènes WebGL** | `references/creations/walk-in-3d/guide.md` | `references/modules/threejs-scroll-worlds/guide.md` |
+| **Pipeline 3D (Blender → glTF, LOD, Spline, Rive, Barba)** | `references/animation/pipeline-3d-web-et-moteurs/guide.md` | `references/modules/threejs-scene/guide.md` |
+| **Boutique luxe showroom, rideaux & 360°** | `references/creations/boutique-luxe-showroom/guide.md` | `references/creations/boutons/guide.md` |
+| **App Mobile UI, Nav, Liquid Glass & AI UI 2026** | `references/creations/mobile-et-nav/guide.md` | `references/packs/design-ui-ux-et-apple.md` |
+| **Dashboard Data-Viz, Onboarding & Checkout SaaS** | `references/creations/saas-dataviz-et-conversion/guide.md` | `references/web/performance-optimization/guide.md` |
+| **Vidéo pub, Motion Design & Reels (Remotion/FFmpeg)** | `references/modules/video-motion-ads/guide.md` | `references/tiktok/motion-3d-and-video.md` |
+| **Spec, TDD, implémentation & livraison** | `references/code/spec-driven-development/guide.md` | `references/modules/quality-gate/guide.md` ou `ecc-workflow/guide.md` |
+| **Bug difficile ou simplification de code** | `references/code/diagnosing-bugs/guide.md` | `references/code/code-simplification/guide.md` |
+| **Sécurité, OWASP & Threat Model** | `references/packs/securite-et-audit.md` | `references/code/security-and-hardening/guide.md` |
+| **Architecture, Backend, SQL & Mobile** | `references/packs/architecture-et-backend.md` | `references/packs/qualite-tests-et-devops.md` |
+| **IA, Agents, Evals, RAG, MCP & Veille** | `references/packs/ia-agents-et-prompts.md` | `references/resources/sites-et-bibliotheques.md` |
+
+## Annuaire complet, Prérequis & Licences
+- **Tous les sous-guides & scripts (60+ fichiers)** : `references/INDEX.md`
+- **Outils optionnels** : `PREREQUIS.md` · **Licences officielles** : `licenses/SOURCES.md`

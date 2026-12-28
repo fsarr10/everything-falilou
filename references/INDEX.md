@@ -1,0 +1,57 @@
+# Index complet — EveryThing Falilou
+
+> Annuaire exhaustif (niveau 2). Consulter `SKILL.md` en priorité pour le routage rapide ; n'ouvrir ici que le sous-guide précis nécessaire (max 3 fichiers ouverts à la fois).
+
+## Web & UI/UX (`references/web/`)
+- `references/web/frontend-design/guide.md` — Direction visuelle originale
+- `references/web/frontend-ui-engineering/guide.md` — Construction d'interface
+- `references/web/no-ai-design-slop/guide.md` — Éviter le rendu « fait par IA »
+- `references/web/audit-ai-design-slop/guide.md` — Critiquer un design existant
+- `references/web/accessibility-engineering/guide.md` — Accessibilité WCAG 2.2 AA
+- `references/web/performance-optimization/guide.md` — Performance Core Web Vitals
+
+## Animations & 3D (`references/animation/`)
+- `references/animation/cinematic-gsap-lenis-et-scroll/guide.md` — Système GSAP + Lenis (MengTo MIT), 8 Scroll Animations (Maglr), Animation On Scroll zéro dépendance & Formats Éditoriaux
+- `references/animation/pipeline-3d-web-et-moteurs/guide.md` — Choix moteurs (Three.js/R3F/Babylon/PixiJS/A-Frame/Barba/Rive) & pipeline Blender → glTF/LOD/Spline
+- `references/animation/scroll-world-storytelling/guide.md` — Récit au scroll
+- `references/animation/gsap-core/guide.md` · `gsap-timeline/guide.md` · `gsap-scrolltrigger/guide.md`
+- `references/animation/gsap-react/guide.md` · `gsap-frameworks/guide.md` · `gsap-plugins/guide.md` · `gsap-utils/guide.md`
+- `references/animation/gsap-performance/guide.md` · `optimize-web-animations/guide.md`
+
+## Créations prêtes à copier (`references/creations/`)
+- `references/creations/boutons/guide.md` — Boutons tactiles, shimmer & magnétiques
+- `references/creations/split/guide.md` — Split text & split layout sticky
+- `references/creations/splash/guide.md` — Splash screen 60fps
+- `references/creations/walk-in-3d/guide.md` — Walk-In 3D (`WASD`, `3D/Walk/Plan`, mini-plan + 7 sites MIT)
+- `references/creations/mobile-et-nav/guide.md` — Mobile UI, Nav (`⌘K`, Dock), Liquid Glass, Dynamic Island, Spatial VisionOS & AI UI 2026
+- `references/creations/boutique-luxe-showroom/guide.md` — Boutique Luxe Showroom, rideaux velours, 360° & configurateur temps réel
+- `references/creations/saas-dataviz-et-conversion/guide.md` — Dashboards Data-Viz (Recharts/Tremor/ECharts/Visx), Onboarding & Checkout Stripe
+
+## Modules avec scripts & annexes (`references/modules/`)
+- `references/modules/ui-ux-pro-max/guide.md` — Moteur BM25 design system (`scripts/search.py`)
+- `references/modules/hallmark/guide.md` — Direction artistique & gates visuels
+- `references/modules/impeccable/guide.md` — Finition UI sans binaire externe
+- `references/modules/anti-vibecode/guide.md` — 43 signes vibecodés + scanner
+- `references/modules/threejs-scroll-worlds/guide.md` — Mondes WebGL au scroll (`scroll-conductor.js`)
+- `references/modules/threejs-scene/guide.md` — Starter Three.js
+- `references/modules/gsap-toolbox/guide.md` — Scripts Python & patterns GSAP
+- `references/modules/video-motion-ads/guide.md` — Montage vidéo, Remotion 60fps & FFmpeg
+- `references/modules/quality-gate/guide.md` — Porte qualité (`quality-gate.sh`)
+- `references/modules/ecc-workflow/guide.md` — Workflow Everything Claude Code
+
+## Code (`references/code/`)
+- `grilling/guide.md` · `spec-driven-development/guide.md` · `planning-and-task-breakdown/guide.md` · `prototype/guide.md`
+- `incremental-implementation/guide.md` · `tdd/guide.md` · `diagnosing-bugs/guide.md`
+- `code-review-and-quality/guide.md` · `code-simplification/guide.md` · `security-and-hardening/guide.md`
+- `git-workflow-and-versioning/guide.md` · `shipping-and-launch/guide.md` · `handoff/guide.md`
+
+## Packs spécialisés (`references/packs/`)
+- `references/packs/securite-et-audit.md` — OWASP, STRIDE, pentest & audit
+- `references/packs/architecture-et-backend.md` — System design, SQL, backend & mobile
+- `references/packs/qualite-tests-et-devops.md` — Product, QA, TDD, revue & DevOps
+- `references/packs/design-ui-ux-et-apple.md` — Apple HIG, Emil & Figma
+- `references/packs/ia-agents-et-prompts.md` — Agents, evals, guardrails LLM, RAG, MCP & Awesome Copilot
+
+## Veille TikTok & Ressources (`references/tiktok/`, `references/resources/`)
+- `references/resources/sites-et-bibliotheques.md` — Sites, libs React/Mobile/3D/Data-Viz & dépôts GitHub
+- `references/tiktok/ui-ux-design.md` · `web-dev-and-apps.md` · `motion-3d-and-video.md` · `ai-and-automation.md`
