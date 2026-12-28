@@ -23,3 +23,4 @@
 - Code strict (`strict: true`, pas de `any` injustifié), fonctions courtes, zéro duplication.
 - **Vérification réelle** après la dernière modification : `lint`, `typecheck`, `test`, `build` et rendu desktop/mobile. Ne jamais déclarer « terminé » sans preuve d'exécution.
 - **Git** : branches courtes (`feat/`, `fix/`, `chore/`), Conventional Commits, relecture `git diff` avant commit, jamais de `force-push` sur `main`/`master`.
+- **Catalogue visuel** : dès qu'un nouvel élément visuel, animation, composant ou bibliothèque UI est ajouté au skill, mettre systématiquement à jour `/home/falilou/Bureau/everything-falilou-catalogue.html` avec un aperçu interactif et son bouton « Copier pour mon agent ».
