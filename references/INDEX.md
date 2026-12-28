@@ -27,7 +27,8 @@
 - `references/creations/mobile-et-nav/guide.md` — Mobile UI, Nav (`⌘K`, Dock), Liquid Glass, Dynamic Island, Spatial VisionOS & AI UI 2026
 - `references/creations/boutique-luxe-showroom/guide.md` — Boutique Luxe Showroom, rideaux velours, 360° & configurateur temps réel
 - `references/creations/studio-hero-macbook-scroll/guide.md` — Hero Studio Émeraude (Haldoren), regard 360° opaque, badge pendulaire, plongée caméra 3D MacBook & sticky mobile 60fps sans vibration
-- `references/creations/saas-dataviz-et-conversion/guide.md` — Dashboards Data-Viz (Recharts/Tremor/ECharts/Visx), Onboarding & Checkout Stripe
+- `references/creations/saas-dataviz-et-conversion/guide.md` — Dashboards Data-Viz (Recharts/Tremor/ECharts/Visx), Navigation Polymorphe, Onboarding & Checkout Stripe
+- `references/creations/logo-design-svg/guide.md` — Création de Logo SVG anti-AI slop (brief, 3 pistes optiques, tests 16px/monochrome/shelf & brand kit)
 
 ## Modules avec scripts & annexes (`references/modules/`)
 - `references/modules/ui-ux-pro-max/guide.md` — Moteur BM25 design system (`scripts/search.py`)

@@ -95,3 +95,10 @@
 - **ASO Shots** (`https://github.com/ceorkm/aso-shots`) — Skill open-source pour designer et exporter des screenshots App Store & Google Play en HTML → PNG (18 styles éprouvés).
 - **GitDiagram** (`https://gitdiagram.com`) — Transforme n'importe quel dépôt GitHub en diagramme d'architecture interactif explorable.
 - **Hacking with Flutter** (`https://hackingwithflutter.com`) — Plateforme interactive Dart & Flutter full-stack avec playgrounds intégrés.
+- **Logo Design Skill** (`https://github.com/kaankiziltug/logo-design-skill` / `https://designway.md/logo`) — Skill complet de création de logo SVG anti-AI slop (1 400+ logos de référence, tests 16px/monochrome/shelf, export favicon & brand kit).
+- **10 bibliothèques UI, Motion, Charts & Sound (2026)** :
+  - `motionsites.ai` (catalogue d'animations & transitions web) · `horizonx.so` (templates, carrousels & backgrounds animés)
+  - `libraries.dev` (effets gratuits pour apps IA, ex. génération d'image) · `bencho.dev` (blocs interactifs & heatmaps manipulables)
+  - `boardui.com` (composants & graphiques dashboards) · `beui.dev` (composants créatifs animés)
+  - `transitions.dev` (catalogue & créateur de transitions sur-mesure) · `uiarc.dev` (composants UI curatés)
+  - `kobra.systems` (composants interactifs avec **sound effects** intégrés) · `evilcharts.com` (graphiques React aux transitions d'entrée soignées)
