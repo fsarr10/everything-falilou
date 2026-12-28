@@ -26,6 +26,7 @@
 - `references/creations/walk-in-3d/guide.md` — Walk-In 3D (`WASD`, `3D/Walk/Plan`, mini-plan + 7 sites MIT)
 - `references/creations/mobile-et-nav/guide.md` — Mobile UI, Nav (`⌘K`, Dock), Liquid Glass, Dynamic Island, Spatial VisionOS & AI UI 2026
 - `references/creations/boutique-luxe-showroom/guide.md` — Boutique Luxe Showroom, rideaux velours, 360° & configurateur temps réel
+- `references/creations/studio-hero-macbook-scroll/guide.md` — Hero Studio Émeraude (Haldoren), regard 360° opaque, badge pendulaire, plongée caméra 3D MacBook & sticky mobile 60fps sans vibration
 - `references/creations/saas-dataviz-et-conversion/guide.md` — Dashboards Data-Viz (Recharts/Tremor/ECharts/Visx), Onboarding & Checkout Stripe
 
 ## Modules avec scripts & annexes (`references/modules/`)

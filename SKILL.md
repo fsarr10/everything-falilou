@@ -20,6 +20,7 @@ description: Boîte à outils portable de Falilou pour web, UI/UX, animations (G
 | **Site 3D Walk-In navigable & scènes WebGL** | `references/creations/walk-in-3d/guide.md` | `references/modules/threejs-scroll-worlds/guide.md` |
 | **Pipeline 3D (Blender → glTF, LOD, Spline, Rive, Barba)** | `references/animation/pipeline-3d-web-et-moteurs/guide.md` | `references/modules/threejs-scene/guide.md` |
 | **Boutique luxe showroom, rideaux & 360°** | `references/creations/boutique-luxe-showroom/guide.md` | `references/creations/boutons/guide.md` |
+| **Hero Studio Émeraude, Regard 360° & Scroll MacBook** | `references/creations/studio-hero-macbook-scroll/guide.md` | `references/animation/cinematic-gsap-lenis-et-scroll/guide.md` |
 | **App Mobile UI, Nav, Liquid Glass & AI UI 2026** | `references/creations/mobile-et-nav/guide.md` | `references/packs/design-ui-ux-et-apple.md` |
 | **Dashboard Data-Viz, Onboarding & Checkout SaaS** | `references/creations/saas-dataviz-et-conversion/guide.md` | `references/web/performance-optimization/guide.md` |
 | **Vidéo pub, Motion Design & Reels (Remotion/FFmpeg)** | `references/modules/video-motion-ads/guide.md` | `references/tiktok/motion-3d-and-video.md` |
