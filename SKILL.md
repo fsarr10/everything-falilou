@@ -6,10 +6,13 @@ description: Boîte à outils portable de Falilou pour web, UI/UX, animations (G
 # EveryThing Falilou
 
 ## Méthode (stricte)
-1. Répondre dans la langue de l'utilisateur et lire `references/REGLES.md` en priorité (sécurité, WCAG 2.2 AA, `prefers-reduced-motion`, vérification réelle).
-2. **Maximum 3 fichiers ouverts à la fois** : choisir **1 guide principal** dans la table ci-dessous. Pour un sous-guide précis (ex. GSAP React, Git, debug), consulter `references/INDEX.md`.
-3. Les consignes de l'utilisateur et du projet (`AGENTS.md` inclus) passent avant les guides. Aucun téléchargement ni installation automatique (voir `PREREQUIS.md`).
-4. Avant de livrer, vérifier réellement le résultat (tests, lint, rendu desktop/mobile, accessibilité).
+1. Répondre dans la langue de l'utilisateur et lire `references/REGLES.md` en priorité (sécurité, WCAG 2.2 AA, `prefers-reduced-motion`, **Loi Zéro-Vibecode & UI/UX Autonome**, vérification réelle).
+2. **Loi Zéro-Vibecode (toujours active, même sur un prompt court du type « crée un site e-commerce »)** : pour **tout** site, landing page ou interface UI, même si l'utilisateur ne précise aucun design, appliquer obligatoirement les règles UI/UX du skill + les **43 règles anti-vibecode** (`references/modules/anti-vibecode/references/signs.md`) :
+   - **Avant d'écrire 1 ligne d'UI** : annoncer en 1 ligne la direction artistique réelle adaptée au secteur (1 palette hors violet/indigo, 1 typographie hors Inter/Geist/Space Grotesk, 1 structure hors hero centré + 3 cartes).
+   - **Avant livraison** : exécuter `node references/modules/anti-vibecode/scripts/scan.mjs <projet>` + contrôle visuel desktop/mobile jusqu'à **0/43 signes vibecodés** (sauf consigne explicite de l'utilisateur).
+3. **Maximum 3 fichiers ouverts à la fois** : choisir **1 guide principal** dans la table ci-dessous. Pour un sous-guide précis (ex. GSAP React, Git, debug), consulter `references/INDEX.md`.
+4. Les consignes explicites de l'utilisateur et du projet (`AGENTS.md` inclus) passent avant les guides. Aucun téléchargement ni installation automatique (voir `PREREQUIS.md`).
+5. Avant de livrer, vérifier réellement le résultat (tests, lint, scan anti-vibecode `0/43`, rendu desktop/mobile, accessibilité).
 
 ## Routage Maître (1 besoin = 1 point d'entrée)
 | Besoin | Guide principal | Complément si nécessaire |
