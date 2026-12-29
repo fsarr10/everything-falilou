@@ -30,6 +30,7 @@
 - `references/creations/saas-dataviz-et-conversion/guide.md` — Dashboards Data-Viz (Recharts/Tremor/ECharts/Visx), Navigation Polymorphe, Onboarding & Checkout Stripe
 - `references/creations/logo-design-svg/guide.md` — Création de Logo SVG anti-AI slop (brief, 3 pistes optiques, tests 16px/monochrome/shelf & brand kit)
 - `references/creations/heyo-editorial-portfolio/guide.md` — Template clair « Heyo.is » (blanc pur, jaune `#FFE600`, collage 3 rangées, accordéon noir arrondi, footer marquee géant & CV PDF A4 1 page)
+- `references/creations/cylindrical-wall-character-webgl/guide.md` — Mur Cylindrique WebGL 2 360°, sol carrelé radial réfléchissant, personnage pointeur articulé (`uBras`) + fil SVG (`svg.fils`) & fiche projet FLIP (`<dialog>`)
 
 ## Modules avec scripts & annexes (`references/modules/`)
 - `references/modules/ui-ux-pro-max/guide.md` — Moteur BM25 design system (`scripts/search.py`)
