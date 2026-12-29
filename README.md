@@ -36,7 +36,6 @@ La plupart des agents IA produisent par défaut des interfaces génériques (« 
 | **FallouTech Studio** | Hero studio émeraude, suivi du regard 360°, plongée caméra MacBook au scroll, mobile 60 fps | [falloutech.site](https://falloutech.site) |
 | **Alioune ABN** | Direction artistique forte, parcours interactif, fluidité éditoriale | [abn-topaz.vercel.app](https://abn-topaz.vercel.app) |
 | **SenLudo** | Jeu multijoueur temps réel Web & Android, 1v1 classé & Pass & Play | [senludo.com](https://www.senludo.com) |
-| **Guemilatou Tapsoba** | Portfolio éditorial clair (template Heyo.is) + CV PDF A4 généré en 1 page | [guemilatou-tapsoba.vercel.app](https://guemilatou-tapsoba.vercel.app) |
 
 ---
 
