@@ -49,7 +49,30 @@
 
 ## 4. Déclinaison de palette (re-skinning propre)
 
-Pour adapter le template à une autre marque (ex. **FallouTech Émeraude**), il suffit de synchroniser **3 endroits** :
-1. `style.css` : `--encre`, `--creme`, `--accent` (ex. `#0B3B26`), dégradé `body::before`, fond verre `.nav`.
-2. `mur-dessin.js` (shader) : `fondCouleur(q)` (dégradé radial), couleurs des dalles `s`, filet de plinthe, teinte de reflet/ombre au sol et voile sombre sous les textes (`uTextes`).
-3. `fiche.css` : fond sombre `.fiche .fond`, `.une-image::after`, `.panneau` et `meta[name="theme-color"]`.
+Pour adapter le template à une autre marque (ex. **FallouTech Émeraude Studio** — `https://v2.falloutech.site`), il suffit de synchroniser **3 endroits** :
+1. `style.css` : `--encre` (`#051c12`), `--creme` (`#f4fbf7`), `--fond` (`#0b7a4b`), dégradé studio lumineux `body::before`, fond verre `.nav`.
+2. `mur-dessin.js` (shader) : `fondStudio(q)` (dégradé radial lumineux + halo dynamique qui suit la position X du personnage), dalles `sd`, filet de plinthe vif, teinte de reflet/ombre au sol et voile sombre sous les textes (`uTextes`).
+3. `fiche.css` : fond sombre `.fiche .fond`, `.une-image::after`, et `meta[name="theme-color"]`.
+
+## 5. Leçons de production (`v2.falloutech.site` — pièges corrigés)
+
+1. **Personnage 3D anime HQ en 3 poses (`neutre`, `pointe`, `croise`)** :
+   - Générer les 3 poses sur **fond magenta uni `#FF00FF`** sans ombre au sol (style 3D anime avec rim-light studio assorti à la palette), puis détourer avec `despill` magenta et aligner les 3 sprites à la même hauteur de semelles (`y = 0.968`).
+   - **Pose bras croisés après 3 secondes d'inactivité** : incrémenter `perso.tempsRepos += dt` quand `etat === "repos" && !auContact`, basculer `uCroiseMix` vers `1` à `>= 3.0s` (transition rapide `suivre(..., 18, dt)` avec snap `< 0.04` / `> 0.96` pour ne jamais rester dans un fondu mou), et penser au cache-busting `?v=2` sur les URLs WebP lors des mises à jour.
+2. **Correspondance 100 % écran ↔ clic sur N projets (7 colonnes géantes)** :
+   - Garder **`colonnes = 7`** pour préserver la courbure enveloppante et la grande taille des écrans, et répartir jusqu'à 9–14 projets sur les 2 rangées via une formule entière strictement identique en GLSL et JS :
+     `ii = mod(floor(i + 0.5), 7)` → `n = mod(ii + rr * 4, nombre)`.
+   - Dans `toucher(x, y)`, toujours tester **en premier** l'écran agrandi actif (`1 + 0.07 * e.actif.force`) puis vérifier les bornes exactes `abs(px) <= demiX && abs(py) <= demiY` pour ignorer les marges vertes entre écrans.
+3. **Articulation d'épaule circulaire sans coupure (GLSL column-major)** :
+   - Si la pose `pointe` a un angle naturel de bras (`BASE_BRAS = atan2(EPAULE.y - DOIGT.y, DOIGT.x - EPAULE.x)`), aligner le masque (`axeBras`) sur l'axe réel du bras en tenant compte que **`mat2(a, b, c, d)` est column-major en GLSL** !
+   - Utiliser un capuchon circulaire sur l'épaule (`1.0 - smoothstep(.026, .044, length(u))`) et une enveloppe verticale assez large (`±0.095`) pour que la manche, le poignet et la main restent 100 % solidaires en haut, à l'horizontale (Contact) et en bas.
+   - Vérifier en continu `coteIdeal = but[0] >= L/2 + perso.x ? 1 : -1` : si le côté change, déclencher automatiquement le demi-tour 3D en l'air (`e.miroir`) pour changer de bras (droit ↔ gauche) sans jamais rester figé sur l'ancien projet.
+4. **Trait blanc SVG (`svg.fils`) toujours visible** :
+   - Si le bout du doigt est déjà proche ou dans le bord de l'écran survolé, tracer quand même vers l'intérieur du projet (`bout + (but - bout) * 0.55`) pour que le fil blanc + point s'affichent systématiquement sur les 4 quadrants.
+5. **Zéro flou après les mouvements (verrouillage Retina)** :
+   - Ne **jamais** réduire automatiquement la résolution canvas (`qualite *= 0.67`) sur un shader léger de sprites RGBA : verrouiller le DPR à `Math.min(devicePixelRatio || 1, 2)` pour garder une netteté constante desktop & mobile.
+6. **Navbar mobile & pilule active dynamique** :
+   - Déplacer `aria-current="page"` entre `Projets` et `Contact` (au clic et au scroll `auContact`), et sur mobile (`max-width: 640px`) utiliser `padding: 0 12px 0 14px`, `gap: 12px`, `flex-shrink: 0` pour éviter toute collision ou débordement.
+7. **Déploiement multi-sites sur le même repo GitHub + sous-domaine Vercel** :
+   - Placer la V2 dans un dossier `v2/` du même repo Next.js (`tsconfig.json` n'inclut que `*.ts/*.tsx`, zéro impact sur le build principal), lier un 2e projet Vercel (`vercel link --project <nom>-v2` depuis `v2/`), déployer `vercel --prod` et attacher le sous-domaine (`vercel domains add v2.domaine.site <nom>-v2`).
+

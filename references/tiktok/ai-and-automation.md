@@ -655,3 +655,9 @@ Claude (36), Claude Code (16), GitHub (11), Instagram (4), Higgsfield (3), Figma
 - Patterns produit 3D montrés : sélecteur de coloris (`Graphite`, `Sand`, `Ice`), comparateur interactif avant/après (`Drag to compare` poussière vs eau IPX6), vue 360° (`Drag to rotate`), sélecteur de taille (`32L`, `24L`, `40L`) et options add-ons.
 - Utilisation de `motionsites.ai` (catalogue de templates 3D & Interactive, MCP, Backgrounds, Studio).
 - **Lien** : https://www.tiktok.com/@codevibes_1/video/7718157504311463190
+
+
+### 29/12/2026 — AI Design Workflow & Écosystème de Skills Claude
+- **@adrien.ninet — AI Design Workflow (« It just needs to see what good looks like first »)** : https://vt.tiktok.com/ZSt6Y9hL2/ — Pour obtenir un design de niveau agence avec l’IA, toujours fournir d’abord des références visuelles précises (captures réelles, moodboard, tokens de couleur/typo, proportions) avant de générer le code.
+- **@clementcathalaai — 11 dépôts GitHub gratuits de skills Claude** : https://vt.tiktok.com/ZSt6YW7Uv/ — Liste curatée : `awesome-claude-skills`, `agent-skills`, `obsidian-skills`, `planning-with-files`, `ui-ux-pro-max`, `marketingskills`, `mattpocock/skills`, `claude-mem`, `everything-claude-code`, `superpowers`, `anthropics/skills`.
+- **@promptifexappofficial — 5 Claude skills pour Product Designers** : https://vt.tiktok.com/ZSt62wSE5/ — Design judgment, App Store screenshots / ASO, design systems, audit UX (*« Skills do not replace taste. They help you move faster »*).

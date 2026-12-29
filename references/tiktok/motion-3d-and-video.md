@@ -248,3 +248,7 @@ Claude (11), CSS (3), Claude Code (3), GitHub (2), Blender (2), Blender MCP (2),
 - Patterns produit 3D montrés : sélecteur de coloris (`Graphite`, `Sand`, `Ice`), comparateur interactif avant/après (`Drag to compare` poussière vs eau IPX6), vue 360° (`Drag to rotate`), sélecteur de taille (`32L`, `24L`, `40L`) et options add-ons.
 - Utilisation de `motionsites.ai` (catalogue de templates 3D & Interactive, MCP, Backgrounds, Studio).
 - **Lien** : https://www.tiktok.com/@codevibes_1/video/7718157504311463190
+
+
+### 29/12/2026 — Micro-interactions Web à forte rétention
+- **@charles.unemployed — Micro-interactions qui font rester les visiteurs plus longtemps** : https://vt.tiktok.com/ZSt6d58xn/ — Références créatives à étudier : Blacklead Studio, Alex Chen, Matheus Brandão, Inam, Jamik, Sabo Sugi, Hvade, Nelka Caceres-Rivera, TITARVL et The Start (interactions Webflow/Framer qui récompensent le survol et l’exploration sans alourdir la page).

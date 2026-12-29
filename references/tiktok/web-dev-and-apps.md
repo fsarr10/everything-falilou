@@ -454,3 +454,7 @@ Claude Code (12), Claude (9), GitHub (6), CSS (5), WhatsApp (4), React (4), Fram
 - **@matteocourquin — Google Modern Web Guidance (212 fonctionnalités Baseline)** : https://www.tiktok.com/@matteocourquin/video/7715487425556008214 (intégré dans `references/web/modern-web-guidance/guide.md`).
 - **@nassim.zaidi — Cinematic Skill (MIT) : documentaire narré autonome sur archives Wikimedia** : https://www.tiktok.com/@nassim.zaidi/video/7720690555272891656 (intégré dans `references/modules/video-motion-ads/guide.md`).
 - **@junaid_jamel — Sites for Developers (`aso-shots`, `shaders.paper.design`, `gitdiagram.com`, `hackingwithflutter.com`)** : https://www.tiktok.com/@junaid_jamel/video/7724354387363106100 (intégré dans `references/creations/mobile-et-nav/guide.md` et `references/resources/sites-et-bibliotheques.md`).
+
+
+### 29/12/2026 — 10 Tips SEO Essentiels
+- **@matteocourquin — Les 10 tips SEO que tu dois connaître** : https://vt.tiktok.com/ZSt6YEWpC/ — Checklist SEO incontournable : balises `<title>` & `<meta description>` uniques, hiérarchie H1–H3 propre, Core Web Vitals rapides, images WebP compressées avec `alt`, maillage interne logique, `sitemap.xml` + `robots.txt`, indexation Google Search Console, données structurées JSON-LD, mobile-first et alignement sur l’intention de recherche.

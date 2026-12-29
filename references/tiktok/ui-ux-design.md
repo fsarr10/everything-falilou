@@ -471,3 +471,10 @@ Claude (12), GitHub (4), Claude Code (4), CSS (4), Figma (4), React (4), Framer 
 - **@jackroberts____ — `kaankiziltug/logo-design-skill` (workflow logo SVG anti-AI slop, tests 16px/monochrome/shelf & brand kit)** : https://www.tiktok.com/@jackroberts____/video/7724355511637888295 (intégré dans `references/creations/logo-design-svg/guide.md`).
 - **@matteocourquin — Chrome Modern Web Guidance (212 standards Baseline)** : https://www.tiktok.com/@matteocourquin/video/7715487425556008214 (déjà intégré dans `references/web/modern-web-guidance/guide.md`).
 - **@junaid_jamel — ASO Shots (screenshots App Store & Play Store HTML → PNG)** : https://www.tiktok.com/@junaid_jamel/photo/7724354387363106100 (déjà intégré dans `references/resources/sites-et-bibliotheques.md`).
+
+
+### 29/12/2026 — E-Commerce Mode 360° (Ombeline), 20 Détails UI Pro, BTP & Studio Créatif
+- **@the.d.web.designe — Concept « OMBELINE » (site mode avec rotation 360° du vêtement)** : https://vt.tiktok.com/ZSt6dwUPR/ — Le vêtement tourne sur lui-même en continu ou au drag pour voir la coupe, le tombé et chaque détail comme en boutique (à combiner avec `references/creations/boutique-luxe-showroom/guide.md`).
+- **@murphmaxxing — 20 détails UI des meilleures apps (`murphmaxxing.com/vault`)** : https://vt.tiktok.com/ZSt6dnKe9/ — Skeleton loaders fluides, **Amazon safe triangle** (zone triangulaire de tolérance curseur sur les menus déroulants pour éviter la fermeture accidentelle), micro-états et transitions soignées.
+- **@fraxbit — Site web pour entreprise de construction / BTP** : https://vt.tiktok.com/ZSt62C3qt/ — Direction industrielle propre, réalisations structurées, preuves terrain et CTA devis direct.
+- **@vertexstudio.ci — Positionnement studio créatif (qualité agence & prix compétitif)** : https://vt.tiktok.com/ZStjKGwWV/ — Présentation directe d’offre orientée valeur perçue et qualité visuelle.
