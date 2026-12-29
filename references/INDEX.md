@@ -33,6 +33,7 @@
 - `references/creations/cylindrical-wall-character-webgl/guide.md` — Mur Cylindrique WebGL 2 360°, sol carrelé radial réfléchissant, personnage pointeur articulé (`uBras`) + fil SVG (`svg.fils`) & fiche projet FLIP (`<dialog>`)
 
 ## Modules avec scripts & annexes (`references/modules/`)
+- `references/modules/motionsites-web-builder/guide.md` — MotionSites Cinematic Web Builder (4 skills, 39 designs + prompts, `scrub.js`, `stage.js`, 76 vidéos de fond & 55+ recettes)
 - `references/modules/ui-ux-pro-max/guide.md` — Moteur BM25 design system (`scripts/search.py`)
 - `references/modules/hallmark/guide.md` — Direction artistique & gates visuels
 - `references/modules/impeccable/guide.md` — Finition UI sans binaire externe
