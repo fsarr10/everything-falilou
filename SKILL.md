@@ -30,7 +30,7 @@ description: Boîte à outils portable de Falilou pour web, UI/UX, animations (G
 | **Spec, TDD, implémentation & livraison** | `references/code/spec-driven-development/guide.md` | `references/modules/quality-gate/guide.md` ou `ecc-workflow/guide.md` |
 | **Bug difficile ou simplification de code** | `references/code/diagnosing-bugs/guide.md` | `references/code/code-simplification/guide.md` |
 | **Sécurité, OWASP & Threat Model** | `references/packs/securite-et-audit.md` | `references/code/security-and-hardening/guide.md` |
-| **Architecture, Backend, SQL & Mobile** | `references/packs/architecture-et-backend.md` | `references/packs/qualite-tests-et-devops.md` |
+| **Architecture, Backend, SQL, Mobile & Blood** | `references/packs/architecture-et-backend.md` | `references/packs/qualite-tests-et-devops.md` ou `references/modules/blood-lang/guide.md` |
 | **IA, Agents, Evals, RAG, MCP & Veille** | `references/packs/ia-agents-et-prompts.md` | `references/resources/sites-et-bibliotheques.md` |
 
 ## Annuaire complet, Prérequis & Licences

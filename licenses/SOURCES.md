@@ -10,6 +10,7 @@
 - **`affaan-m/everything-claude-code` (ECC — synthèse méthodologique uniquement)** : `licenses/ecc-everything-claude-code-LICENSE.txt`
 - **`nextlevelbuilder/ui-ux-pro-max-skill`** : `licenses/ui-ux-pro-max-LICENSE.txt`
 - **`Motionsites-AI/claude-skill`** : `licenses/motionsites-claude-skill-LICENSE.txt` (MIT pour skills, code & prompts Cinematic Scroll / Walk-In / 3D)
+- **`anomalyco/blood`** : `licenses/blood-lang-LICENSE.txt` (MIT — skill officiel Blood `v0.0.26`)
 
 ## Licences non trouvées / inconnues
 Voir `licenses/LICENCES-INCONNUES.md`.
