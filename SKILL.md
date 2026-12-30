@@ -17,11 +17,12 @@ description: Boîte à outils portable de Falilou pour web, UI/UX, animations (G
 ## Routage Maître (1 besoin = 1 point d'entrée)
 | Besoin | Guide principal | Complément si nécessaire |
 |---|---|---|
-| **Site, landing page ou design system** | `references/web/frontend-design/guide.md` | `references/modules/awwwards/guide.md`, `ui-ux-pro-max/guide.md` ou `hallmark/guide.md` |
+| **Site, landing page ou design system** | `references/web/frontend-design/guide.md` | `references/modules/awwwards/guide.md`, `design-classics-9-frameworks/guide.md`, `antialgorithm/guide.md`, `ui-ux-pro-max/guide.md` ou `hallmark/guide.md` |
 | **Site niveau Awwwards, Direction artistique & Jury** | `references/modules/awwwards/guide.md` | `references/modules/motionsites-web-builder/guide.md` ou `anti-vibecode/guide.md` |
-| **Audit UI / « ça fait IA » (vibecodé)** | `references/modules/anti-vibecode/guide.md` | `references/web/audit-ai-design-slop/guide.md` |
+| **Audit UI / « ça fait IA » (vibecodé)** | `references/modules/anti-vibecode/guide.md` | `references/modules/design-classics-9-frameworks/guide.md` ou `references/web/audit-ai-design-slop/guide.md` |
+| **Copywriting humain, SEO, AI SEO (GEO) & Pricing** | `references/modules/marketing-seo-growth/guide.md` | `references/modules/humanizer/guide.md` ou `references/modules/antialgorithm/guide.md` |
 | **Motion cinématique, GSAP, Lenis & Scroll** | `references/animation/cinematic-gsap-lenis-et-scroll/guide.md` | `references/modules/gsap-toolbox/guide.md` ou `motionsites-web-builder/guide.md` |
-| **Site 3D Walk-In navigable & scènes WebGL** | `references/creations/walk-in-3d/guide.md` | `references/modules/threejs-scroll-worlds/guide.md` ou `motionsites-web-builder/guide.md` |
+| **Site 3D Walk-In navigable & Coupes 3D** | `references/creations/walk-in-3d/guide.md` | `references/modules/visualize-3d/guide.md`, `threejs-scroll-worlds/guide.md` ou `motionsites-web-builder/guide.md` |
 | **Pipeline 3D (Blender → glTF, LOD, Spline, Rive, Barba)** | `references/animation/pipeline-3d-web-et-moteurs/guide.md` | `references/modules/threejs-scene/guide.md` |
 | **Boutique luxe showroom, rideaux & 360°** | `references/creations/boutique-luxe-showroom/guide.md` | `references/creations/boutons/guide.md` |
 | **Hero Studio Émeraude, Regard 360° & Scroll MacBook** | `references/creations/studio-hero-macbook-scroll/guide.md` | `references/animation/cinematic-gsap-lenis-et-scroll/guide.md` |
@@ -32,7 +33,7 @@ description: Boîte à outils portable de Falilou pour web, UI/UX, animations (G
 | **Bug difficile ou simplification de code** | `references/code/diagnosing-bugs/guide.md` | `references/code/code-simplification/guide.md` |
 | **Sécurité, OWASP & Threat Model** | `references/packs/securite-et-audit.md` | `references/code/security-and-hardening/guide.md` |
 | **Architecture, Backend, SQL, Mobile & Blood** | `references/packs/architecture-et-backend.md` | `references/packs/qualite-tests-et-devops.md` ou `references/modules/blood-lang/guide.md` |
-| **IA, Agents, Evals, RAG, MCP & Veille** | `references/packs/ia-agents-et-prompts.md` | `references/resources/sites-et-bibliotheques.md` |
+| **IA, Agents, Evals, RAG, MCP, Browser & Veille** | `references/packs/ia-agents-et-prompts.md` | `references/modules/agent-browser/guide.md` ou `references/resources/sites-et-bibliotheques.md` |
 
 ## Annuaire complet, Prérequis & Licences
 - **Tous les sous-guides & scripts (60+ fichiers)** : `references/INDEX.md`

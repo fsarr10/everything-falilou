@@ -252,3 +252,7 @@ Claude (11), CSS (3), Claude Code (3), GitHub (2), Blender (2), Blender MCP (2),
 
 ### 29/12/2026 — Micro-interactions Web à forte rétention
 - **@charles.unemployed — Micro-interactions qui font rester les visiteurs plus longtemps** : https://vt.tiktok.com/ZSt6d58xn/ — Références créatives à étudier : Blacklead Studio, Alex Chen, Matheus Brandão, Inam, Jamik, Sabo Sugi, Hvade, Nelka Caceres-Rivera, TITARVL et The Start (interactions Webflow/Framer qui récompensent le survol et l’exploration sans alourdir la page).
+
+### 30/12/2026 — 20 Styles d'Animation Motion & 10 Principes Motion/UX
+- **@millee.md — 20 styles d'animations motion** : https://vt.tiktok.com/YSJNM6uTnW/ — Liste complète de 20 styles nommés à donner à l'IA : Particles, Liquid morph, Holographic, Neon glow, Wireframe 3D, Glassmorphism, Kinetic type, Isometric, Clay 3D, ASCII art, Gradient mesh, Comic book, Split-flap, Retro VHS, Halftone, Bauhaus, Pixel art, Blueprint, Art Deco, Neo-brutalism.
+- **@matteocourquin — 10 principes de motion design & psychologie UX** : https://vt.tiktok.com/YSJj8h8qTX/ — 1. Squash & stretch, 2. Anticipation, 3. Slow in / slow out (jamais linéaire), 4. Follow through (inertie), 5. Staggering (apparition décalée), 6. Doherty threshold (< 400 ms), 7. Loi de Fitts, 8. Loi de Hick, 9. Effet Von Restorff, 10. Peak-End Rule (soigner le moment fort et la fin). Intégré dans `references/animation/cinematic-gsap-lenis-et-scroll/guide.md`.

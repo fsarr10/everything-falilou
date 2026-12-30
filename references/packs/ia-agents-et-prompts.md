@@ -413,3 +413,25 @@ Architecture officielle GitHub de personnalisation d'agents IA (`https://awesome
 - **Skills autonomes (`SKILL.md` + assets)** : dossiers portables inter-plateformes (Copilot, Claude Code, Codex, Antigravity) sans dépendance cachée.
 - **Hooks & Plugins** : regrouper agents + skills + hooks en un plugin cohérent par workflow ; toujours auditer un agent tiers avant installation.
 - **Découverte machine (`llms.txt`)** : exposer un index structuré `llms.txt` pour permettre aux agents de découvrir rapidement les guides et APIs d'un dépôt.
+
+---
+## Module : `decepticon-multi-agent-architecture` (Pattern Boss + Spécialistes Frais)
+Pattern d'orchestration haute fiabilité inspiré de Decepticon (applicable à tout système multi-agents, dev, marketing ou sécurité) :
+1. **Un Boss qui planifie uniquement** : rédige la checklist d'étapes et orchestre, mais **n'exécute jamais d'outils lourds lui-même** afin de garder son contexte propre.
+2. **Des spécialistes à contexte frais (0 %)** : chaque sous-agent démarre avec une mémoire vierge, reçoit uniquement le brief + les notes structurées de l'étape précédente, exécute **une seule responsabilité** (ex. `recon`, `build`, `verify`, `report`), écrit ses conclusions concises et quitte.
+3. **Tiering de modèles (coût/latence)** : utiliser un modèle léger/économique (ex. Haiku / Flash) pour l'exploration, la lecture massive et le tri, et réserver le modèle fort aux décisions critiques, au code complexe ou à l'exploitation/vérification finale.
+4. **Limites de sécurité strictes** : périmètre cible explicite, validation humaine obligatoire avant toute action irréversible ou externe.
+
+---
+## Module : `caveman-token-efficiency` (Mode Ultra-Concis)
+Lorsque l'utilisateur demande des réponses rapides ou économiques en tokens :
+- Supprimer les politesses de remplissage (*« Bien sûr, avec plaisir ! Voici une analyse complète… »*).
+- Aller droit au fait : résultat, commande sur une ligne, ou correctif minimal.
+- Conserver 100 % de la précision technique et des vérifications, zéro blabla.
+
+---
+## Module : `paperclip-ai-org-and-memory` (Organigramme d'Agents & Mémoire Persistante)
+Complément au pattern multi-agents :
+- **Organigramme par rôles & KPI (style Paperclip)** : structurer une équipe d'agents autour d'un coordinateur (`CEO` / tech lead) et d'agents métiers (`Marketer`, `Developer`, `Support`), chacun défini par **1 rôle précis** + **1 objectif mesurable** (ex. *« 20 leads qualifiés / semaine »*, *« 0 régression sur le build »*).
+- **Mémoire inter-sessions (style `claude-mem`)** : persister les décisions d'architecture, préférences utilisateur et tâches en cours dans un fichier de mémoire structuré afin de reprendre sans tout réexpliquer.
+- **Hygiène des skills tiers** : avant d'installer un dépôt GitHub de skills, vérifier les étoiles, la date de dernière mise à jour, la licence et lire le contenu du `SKILL.md`.

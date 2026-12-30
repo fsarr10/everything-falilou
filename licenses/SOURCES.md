@@ -11,6 +11,12 @@
 - **`nextlevelbuilder/ui-ux-pro-max-skill`** : `licenses/ui-ux-pro-max-LICENSE.txt`
 - **`Motionsites-AI/claude-skill`** : `licenses/motionsites-claude-skill-LICENSE.txt` (MIT pour skills, code & prompts Cinematic Scroll / Walk-In / 3D)
 - **`anomalyco/blood`** : `licenses/blood-lang-LICENSE.txt` (MIT — skill officiel Blood `v0.0.26`)
+- **`mankidev/antialgorithm`** : `licenses/antialgorithm-LICENSE.txt` (MIT — anti-cliché créatif)
+- **`blader/humanizer`** : `licenses/humanizer-LICENSE.txt` (MIT — suppression des tics d'écriture IA)
+- **`coreyhaines31/marketingskills`** : `licenses/marketingskills-LICENSE.txt` (MIT — SEO Audit, AI SEO, Copywriting, Content Strategy)
+- **`Aaryan1524/Visualize`** : `licenses/visualize-LICENSE.txt` (MIT — coupes et explications 3D interactives)
+- **`vercel-labs/agent-browser`** : `licenses/agent-browser-LICENSE.txt` (Apache-2.0 — automatisation navigateur)
+- **`heygen-com/hyperframes`** : `licenses/hyperframes-LICENSE.txt` (Apache-2.0 — vidéo en code)
 - **`juliobsz/skills`** : `licenses/juliobsz-skills-MIT.txt` (MIT — skills Awwwards Builder + Jury)
 - **`tponscr-debug/claude-skill-awwwards`** : aucune licence publiée dans le dépôt ; intégré pour usage personnel (Direction artistique `/awwwards`).
 

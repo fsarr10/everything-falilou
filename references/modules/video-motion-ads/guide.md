@@ -81,3 +81,11 @@ Pour produire un documentaire vidéo complet (90 s à 5 min+) **sans caméra, sa
 - **Synchronisation exacte sur la voix off** : faire apparaître cartes géographiques, tampons de dates, citations et compteurs de chiffres au timestamp précis où la narration les mentionne.
 - **Habillage sonore & sous-titres** : voix off (synthèse locale gratuite ou voix enregistrée/clonée autorisée) + effets sonores subtils (*whoosh*, clic archive, papier) + musique d'ambiance duckée (`-18 dB` sous la voix) + sous-titres synchronisés.
 - **Qualité éditoriale (YouTube)** : apporter un vrai angle de recherche et une narration travaillée (éviter les vidéos génériques produites à la chaîne).
+
+---
+
+## Écosystème Code-Video & Animation 2026 (Veille TikTok)
+- **HyperFrames** (`heygen-com/hyperframes`, Apache-2.0 — voir `licenses/hyperframes-LICENSE.txt`) : éditeur/moteur vidéo IA pilotable en code pour créer, monter et refaire des vidéos à partir de prompts ou de rushs.
+- **Lemo-Opuscar** : 66 styles de films animés 100 % en code (Three.js / JS : *Spy titles*, *Glass product*, *Brick toy*, *Pixel RPG*) sans générateur vidéo payant.
+- **Shorts Studio** : pipeline local **Remotion + Three.js** pour générer des courts-métrages/dessins animés 3D verticaux avec voix off et sous-titres synchronisés.
+- **Keyframes** (`getkeyframes.com`) : montage rapide et habillage dynamique orienté Reels/TikTok tech.

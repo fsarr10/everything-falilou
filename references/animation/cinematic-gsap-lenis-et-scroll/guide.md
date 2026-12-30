@@ -117,3 +117,21 @@ Pour transformer un site statique en expérience fluide sans surcharger le rendu
   2. Ajouter les entrées GSAP (titre + apparition de sections) et vérifier la lisibilité mobile.
   3. Choisir **1 seul** fond, **1** texte animé et **1** bouton nommés précisément depuis `reactbits.dev` (ex. `Aurora` derrière le Hero) au lieu d'empiler des effets.
   4. Affiner par retouches ciblées : vitesse (« plus lent »), intensité (« plus discret ») et portée (« uniquement sur l'accueil »).
+
+---
+
+## Les 10 Principes de Motion Design & Psychologie UX (Apps & Web)
+1. **Squash & stretch** : légère déformation élastique à l'impact pour donner du poids et de la vie.
+2. **Anticipation** : micro-mouvement en sens inverse juste avant l'action principale (ex. icône d'envoi qui recule avant de partir).
+3. **Slow in, slow out** : toujours accélérer/décélérer en douceur (`cubic-bezier` / `ease-out`), **jamais linéaire** sur les transitions UI.
+4. **Follow through** : légère inertie des éléments secondaires juste après l'arrêt principal.
+5. **Staggering** : apparition en décalé (`30–60 ms`) des items d'une liste plutôt que d'un seul bloc.
+6. **Doherty threshold** : garder toute réponse/transition interactive **sous 400 ms** pour maintenir l'attention.
+7. **Loi de Fitts** : cibles primaires larges et proches du pouce/curseur (min `44×44 px`).
+8. **Loi de Hick** : limiter le nombre de choix visibles pour accélérer la décision.
+9. **Effet Von Restorff** : un seul élément visuellement contrasté pour guider l'œil vers l'action clé.
+10. **Peak-End Rule** : l'utilisateur juge l'ensemble de l'expérience sur son **pic émotionnel** et sa **fin** (soigner l'état de confirmation / succès final).
+
+## Répertoire des 20 Styles d'Animation Motion (Vocabulaire de direction)
+1. `Particles` · 2. `Liquid morph` · 3. `Holographic` · 4. `Neon glow` · 5. `Wireframe 3D` · 6. `Glassmorphism` · 7. `Kinetic type` · 8. `Isometric` · 9. `Clay 3D` · 10. `ASCII art` · 11. `Gradient mesh` · 12. `Comic book` · 13. `Split-flap` (panneau mécanique d'aéroport) · 14. `Retro VHS` · 15. `Halftone` (trame de points) · 16. `Bauhaus` · 17. `Pixel art` · 18. `Blueprint` (plan technique bleu) · 19. `Art Deco` · 20. `Neo-brutalism`.
+*(Toujours filtrer le choix par la Loi Zéro-Vibecode : 1 seul style fort adapté au métier, jamais de mélange ou de néon/glassmorphism par défaut sans brief).*

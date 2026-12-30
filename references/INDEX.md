@@ -34,6 +34,12 @@
 
 ## Modules avec scripts & annexes (`references/modules/`)
 - `references/modules/awwwards/guide.md` — Pack Awwwards Studio (`juliobsz/skills` Builder + Jury MIT & `tponscr-debug/claude-skill-awwwards` Direction artistique `/awwwards`, 24 guides & 11 scripts audit/capture)
+- `references/modules/antialgorithm/guide.md` — Anti-cliché créatif (`mankidev/antialgorithm`, MIT) pour logos, affiches, noms & UI (`SKILL.md` inclus)
+- `references/modules/humanizer/guide.md` — Suppression des tics d'écriture IA (`blader/humanizer`, MIT, 24 motifs Wikipédia + `SKILL.md`)
+- `references/modules/marketing-seo-growth/guide.md` — SEO Audit, AI SEO (GEO), Copywriting, Content Strategy & Pricing (`coreyhaines31/marketingskills`, MIT)
+- `references/modules/design-classics-9-frameworks/guide.md` — Les 9 frameworks classiques de design (Refactoring UI, On Web Typography, Don't Make Me Think, Don Norman, Apple HIG, Microinteractions, Top Design, Lean UX, Steve Jobs Review)
+- `references/modules/visualize-3d/guide.md` — Coupes 3D interactives (`Aaryan1524/Visualize`, MIT), Shorts Studio, Sprite Stacking & Scrolltide
+- `references/modules/agent-browser/guide.md` — Automatisation & vérification navigateur (`vercel-labs/agent-browser`, Apache-2.0)
 - `references/modules/blood-lang/guide.md` — Langage Blood (`anomalyco/blood`, MIT) : syntaxe `v0.0.26`, services `needs`/`provide`, property testing, CLI & référence officielle (`SKILL.md`)
 - `references/modules/motionsites-web-builder/guide.md` — MotionSites Cinematic Web Builder (4 skills, 39 designs + prompts, `scrub.js`, `stage.js`, 76 vidéos de fond & 55+ recettes)
 - `references/modules/ui-ux-pro-max/guide.md` — Moteur BM25 design system (`scripts/search.py`)
