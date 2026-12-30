@@ -17,7 +17,8 @@ description: Boîte à outils portable de Falilou pour web, UI/UX, animations (G
 ## Routage Maître (1 besoin = 1 point d'entrée)
 | Besoin | Guide principal | Complément si nécessaire |
 |---|---|---|
-| **Site, landing page ou design system** | `references/web/frontend-design/guide.md` | `references/modules/ui-ux-pro-max/guide.md`, `hallmark/guide.md` ou `motionsites-web-builder/guide.md` |
+| **Site, landing page ou design system** | `references/web/frontend-design/guide.md` | `references/modules/awwwards/guide.md`, `ui-ux-pro-max/guide.md` ou `hallmark/guide.md` |
+| **Site niveau Awwwards, Direction artistique & Jury** | `references/modules/awwwards/guide.md` | `references/modules/motionsites-web-builder/guide.md` ou `anti-vibecode/guide.md` |
 | **Audit UI / « ça fait IA » (vibecodé)** | `references/modules/anti-vibecode/guide.md` | `references/web/audit-ai-design-slop/guide.md` |
 | **Motion cinématique, GSAP, Lenis & Scroll** | `references/animation/cinematic-gsap-lenis-et-scroll/guide.md` | `references/modules/gsap-toolbox/guide.md` ou `motionsites-web-builder/guide.md` |
 | **Site 3D Walk-In navigable & scènes WebGL** | `references/creations/walk-in-3d/guide.md` | `references/modules/threejs-scroll-worlds/guide.md` ou `motionsites-web-builder/guide.md` |

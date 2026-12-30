@@ -33,6 +33,7 @@
 - `references/creations/cylindrical-wall-character-webgl/guide.md` — Mur Cylindrique WebGL 2 360°, sol carrelé radial réfléchissant, personnage pointeur articulé (`uBras`) + fil SVG (`svg.fils`) & fiche projet FLIP (`<dialog>`)
 
 ## Modules avec scripts & annexes (`references/modules/`)
+- `references/modules/awwwards/guide.md` — Pack Awwwards Studio (`juliobsz/skills` Builder + Jury MIT & `tponscr-debug/claude-skill-awwwards` Direction artistique `/awwwards`, 24 guides & 11 scripts audit/capture)
 - `references/modules/blood-lang/guide.md` — Langage Blood (`anomalyco/blood`, MIT) : syntaxe `v0.0.26`, services `needs`/`provide`, property testing, CLI & référence officielle (`SKILL.md`)
 - `references/modules/motionsites-web-builder/guide.md` — MotionSites Cinematic Web Builder (4 skills, 39 designs + prompts, `scrub.js`, `stage.js`, 76 vidéos de fond & 55+ recettes)
 - `references/modules/ui-ux-pro-max/guide.md` — Moteur BM25 design system (`scripts/search.py`)
