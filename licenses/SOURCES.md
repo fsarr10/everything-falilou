@@ -24,6 +24,7 @@
 - **`lemomo-ai/lemo-opuscar`** : `licenses/lemo-opuscar-LICENSE.txt` (vidéos animées en code dans 99 styles)
 - **`Melvynx/video-agent-skills`** : `licenses/melvynx-video-agent-skills-LICENSE.txt` (MIT — pack de 13 skills de montage vidéo local)
 - **`Leonxlnx/earshot`** : `licenses/earshot-LICENSE.txt` (MIT — sound design procédural CPU + synchro audio timeline)
+- **`zhojyu/nedo`** : `licenses/nedo-LICENSE.txt` (Apache-2.0 — Neural Deformable Optimizer, simulation physique 3D & tissus)
 - **`juliobsz/skills`** : `licenses/juliobsz-skills-MIT.txt` (MIT — skills Awwwards Builder + Jury)
 - **`tponscr-debug/claude-skill-awwwards`** : aucune licence publiée dans le dépôt ; intégré pour usage personnel (Direction artistique `/awwwards`).
 

@@ -23,6 +23,7 @@
 - references/modules/visualize-3d/guide.md : Coupes 3D interactives, Shorts Studio, Sprite Stacking & Scrolltide
 - references/modules/threejs-scroll-worlds/guide.md : Mondes WebGL au scroll (`scroll-conductor.js`)
 - references/modules/threejs-scene/guide.md : Starter Three.js
+- references/modules/nedo-physics/guide.md : Solveur physique neuronal 3D NeDO (tissus, vêtements, soft-body, export Blender)
 - references/modules/gsap-toolbox/guide.md : Scripts & patterns GSAP
 - references/modules/video-motion-ads/guide.md : Pub, Remotion 60fps, FFmpeg, HyperFrames & Lemo-Opuscar
 - references/modules/video-ai-skills/guide.md : Pack 4 skills vidéo IA (HyperFrames, Directing Stickman Videos, OpenMontage, Remotion)
