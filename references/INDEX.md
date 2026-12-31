@@ -31,6 +31,8 @@
 - `references/creations/logo-design-svg/guide.md` — Création de Logo SVG anti-AI slop (brief, 3 pistes optiques, tests 16px/monochrome/shelf & brand kit)
 - `references/creations/heyo-editorial-portfolio/guide.md` — Template clair « Heyo.is » (blanc pur, jaune `#FFE600`, collage 3 rangées, accordéon noir arrondi, footer marquee géant & CV PDF A4 1 page)
 - `references/creations/cylindrical-wall-character-webgl/guide.md` — Mur Cylindrique WebGL 2 360°, sol carrelé radial réfléchissant, personnage pointeur articulé (`uBras`) + fil SVG (`svg.fils`) & fiche projet FLIP (`<dialog>`)
+- `references/creations/foldable-3d-occlusion-hero/guide.md` — Template Produit 3D « UNFOLD / iPhone Duo » : occlusion typographique derrière pics rocheux, 6 rochers flottants en parallaxe, smartphone pliable CSS 3D (scroll + drag) & configurateur titane
+- `references/creations/scroll-film-bakery-6-acts/guide.md` — Template Scroll-Film 6 Actes « Sen Brioche / Maison Crumb » : 251 frames WebP HD sur `<canvas>` (pipeline Google Flow), mode four sombre inversé auto, stepper 01..06, cartes artisanales & panier coulissant
 
 ## Modules avec scripts & annexes (`references/modules/`)
 - `references/modules/awwwards/guide.md` — Pack Awwwards Studio (`juliobsz/skills` Builder + Jury MIT & `tponscr-debug/claude-skill-awwwards` Direction artistique `/awwwards`, 24 guides & 11 scripts audit/capture)

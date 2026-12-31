@@ -29,3 +29,7 @@
 - references/modules/blood-lang/guide.md : Langage Blood v0.0.26
 - references/modules/quality-gate/guide.md : Porte qualité automatisée (`quality-gate.sh`)
 - references/modules/ecc-workflow/guide.md : Workflow Everything Claude Code
+
+## Templates Signature 3D & Scroll-Film (`references/creations/`)
+- references/creations/foldable-3d-occlusion-hero/guide.md : Template produit 3D « UNFOLD / iPhone Duo » (occlusion typographique, parallaxe 3D, dépliage scroll + drag)
+- references/creations/scroll-film-bakery-6-acts/guide.md : Template scroll-film 6 actes « Sen Brioche / Maison Crumb » (251 frames WebP `<canvas>`, mode four sombre, panier artisanal)
