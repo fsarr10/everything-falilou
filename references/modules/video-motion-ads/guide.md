@@ -89,3 +89,30 @@ Pour produire un documentaire vidéo complet (90 s à 5 min+) **sans caméra, sa
 - **Lemo-Opuscar** : 66 styles de films animés 100 % en code (Three.js / JS : *Spy titles*, *Glass product*, *Brick toy*, *Pixel RPG*) sans générateur vidéo payant.
 - **Shorts Studio** : pipeline local **Remotion + Three.js** pour générer des courts-métrages/dessins animés 3D verticaux avec voix off et sous-titres synchronisés.
 - **Keyframes** (`getkeyframes.com`) : montage rapide et habillage dynamique orienté Reels/TikTok tech.
+
+---
+
+## 3 Architectures de Pub App Mobile (Références Studio Validées — Zéro Rendu IA)
+
+Bannir absolument le gabarit « 1 téléphone centré + titre en haut + pilule en bas » répété sur chaque plan. Choisir l'une de ces **3 mises en scène agence** :
+
+1. **Architecture « CashPilot / Apple Studio » (Lancement Premium)** — réf. `@promotion.designer` :
+   - Alterner **fond blanc pur `#FFFFFF`** et **fond couleur profonde** (jamais un seul fond sombre plat).
+   - **Composition asymétrique 2 zones** : téléphone incliné à droite / texte net à gauche, puis bascule inverse.
+   - **3 cartes UI flottantes en 3D côte à côte** avec profondeur de champ (flou sur les côtés, net au centre).
+   - **Plan signature : 2 smartphones 3D qui se croisent en diagonale** sur fond blanc pur.
+   - **End-card épurée sur fond blanc** : icône officielle de l'app (carré arrondi + ombre douce) + badges noirs `Download on the App Store` & `GET IT ON Google Play`.
+
+2. **Architecture « InDrive 2.0 / Dark Cinema » (Conversion Ultra-Stylée, 15s)** — réf. `@younes.xm4ooo` :
+   - Fond noir profond (`#050907`) avec 2 halos organiques doux dans les coins opposés.
+   - **Hook par notification iOS live** en haut de l'écran verrouillé (badge `LIVE` + avatars + message concret) suivi d'un zoom caméra.
+   - **Micro-UI flottante en gros plan** avec **profondeur de champ (flou sur les éléments secondaires)** + zoom macro sur le bouton d'action final.
+   - **Typographie cinétique minimaliste** centrée sur fond noir : 1 ligne courte avec **1 seul mot surligné** dans la couleur d'accent.
+   - **End-card sombre** : icône + nom de l'app + stores.
+
+3. **Architecture « KamiTolong / Clean Tutorial » (Démo & Visite Guidée des Menus)** — réf. `@kamitolong` :
+   - Fond **blanc pur `#FFFFFF`** avec halos pastel/marque très doux dans les coins.
+   - **Icône d'app dans une tuile blanche arrondie** en ouverture.
+   - **Téléphone 3D qui pivote** en alternant gauche/droite avec le texte explicatif court.
+   - **Focus écran + Callouts fléchés propres** (`< Nom de l'action`) pointant directement les vrais boutons de l'interface.
+   - **End-card claire** : logo + badges Google Play & App Store.
