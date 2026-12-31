@@ -42,7 +42,7 @@
 - `references/modules/agent-browser/guide.md` — Automatisation & vérification navigateur (`vercel-labs/agent-browser`, Apache-2.0)
 - `references/modules/blood-lang/guide.md` — Langage Blood (`anomalyco/blood`, MIT) : syntaxe `v0.0.26`, services `needs`/`provide`, property testing, CLI & référence officielle (`SKILL.md`)
 - `references/modules/motionsites-web-builder/guide.md` — MotionSites Cinematic Web Builder (4 skills, 39 designs + prompts, `scrub.js`, `stage.js`, 76 vidéos de fond & 55+ recettes)
-- `references/modules/ui-ux-pro-max/guide.md` — Moteur BM25 design system (`scripts/search.py`)
+- `references/modules/ui-ux-pro-max/guide.md` — Moteur BM25 design system (`references/modules/ui-ux-pro-max/scripts/search.py`)
 - `references/modules/hallmark/guide.md` — Direction artistique & gates visuels
 - `references/modules/impeccable/guide.md` — Finition UI sans binaire externe
 - `references/modules/anti-vibecode/guide.md` — 43 signes vibecodés + scanner

@@ -1,0 +1,30 @@
+# EveryThing Falilou (llms.txt)
+> Boîte à outils portable de Falilou pour web, UI/UX anti-vibecode, Awwwards, animations 3D/GSAP/Scroll, code (TDD, sécurité, DevOps), copywriting/SEO, vidéo en code et veille TikTok.
+
+## Point d'entrée & Outils rapides
+- SKILL.md : routage maître (ouvrir max 2 guides à la fois)
+- references/REGLES.md : Loi Zéro-Vibecode (43 règles), sécurité, WCAG 2.2 AA, prefers-reduced-motion
+- references/INDEX.md : annuaire exhaustif des guides
+- scripts/find-guide.mjs : recherche instantanée de guides (`node scripts/find-guide.mjs "<mots-clés>"`)
+- scripts/health-check.mjs : audit d'intégrité du skill
+
+## Modules principaux (`references/modules/`)
+- references/modules/awwwards/guide.md : Pack Awwwards Studio (Builder, Jury, Direction artistique)
+- references/modules/motionsites-web-builder/guide.md : 39 designs, Cinematic Scroll, Walk-In 3D, 76 vidéos de fond
+- references/modules/anti-vibecode/guide.md : 43 signes vibecodés + scanner (`references/modules/anti-vibecode/scripts/scan.mjs`)
+- references/modules/antialgorithm/guide.md : Anti-cliché créatif pour logos, affiches, noms & UI
+- references/modules/design-classics-9-frameworks/guide.md : 9 frameworks classiques UI/UX (Refactoring UI à Steve Jobs Review)
+- references/modules/ui-ux-pro-max/guide.md : Moteur BM25 design system (`references/modules/ui-ux-pro-max/scripts/search.py`)
+- references/modules/hallmark/guide.md : Direction artistique & gates visuels
+- references/modules/impeccable/guide.md : Finition UI sans binaire externe
+- references/modules/humanizer/guide.md : Suppression des 24 tics d'écriture IA (Wikipédia)
+- references/modules/marketing-seo-growth/guide.md : SEO Audit, AI SEO (GEO), Copywriting, Content Strategy & Pricing
+- references/modules/visualize-3d/guide.md : Coupes 3D interactives, Shorts Studio, Sprite Stacking & Scrolltide
+- references/modules/threejs-scroll-worlds/guide.md : Mondes WebGL au scroll (`scroll-conductor.js`)
+- references/modules/threejs-scene/guide.md : Starter Three.js
+- references/modules/gsap-toolbox/guide.md : Scripts & patterns GSAP
+- references/modules/video-motion-ads/guide.md : Pub, Remotion 60fps, FFmpeg, HyperFrames & Lemo-Opuscar
+- references/modules/agent-browser/guide.md : Automatisation & vérification navigateur
+- references/modules/blood-lang/guide.md : Langage Blood v0.0.26
+- references/modules/quality-gate/guide.md : Porte qualité automatisée (`quality-gate.sh`)
+- references/modules/ecc-workflow/guide.md : Workflow Everything Claude Code
