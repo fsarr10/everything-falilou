@@ -21,6 +21,9 @@
 - **`dsauce/stickman-kino`** : `licenses/stickman-kino-LICENSE.txt` (MIT — réalisation stickman kino)
 - **`OpenMontageInc/OpenMontage`** : `licenses/openmontage-LICENSE.txt` (AGPL-3.0 — production vidéo 12 formats)
 - **`remotion-dev/skills`** : `licenses/remotion-skills-LICENSE.txt` (skills officiels Remotion : `remotion-best-practices` & `remotion-create`)
+- **`lemomo-ai/lemo-opuscar`** : `licenses/lemo-opuscar-LICENSE.txt` (vidéos animées en code dans 99 styles)
+- **`Melvynx/video-agent-skills`** : `licenses/melvynx-video-agent-skills-LICENSE.txt` (MIT — pack de 13 skills de montage vidéo local)
+- **`Leonxlnx/earshot`** : `licenses/earshot-LICENSE.txt` (MIT — sound design procédural CPU + synchro audio timeline)
 - **`juliobsz/skills`** : `licenses/juliobsz-skills-MIT.txt` (MIT — skills Awwwards Builder + Jury)
 - **`tponscr-debug/claude-skill-awwwards`** : aucune licence publiée dans le dépôt ; intégré pour usage personnel (Direction artistique `/awwwards`).
 

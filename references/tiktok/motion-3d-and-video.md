@@ -269,3 +269,9 @@ Claude (11), CSS (3), Claude Code (3), GitHub (2), Blender (2), Blender MCP (2),
 - **@codevibes_1 — Sites 3D interactifs Nano Banana 3 & Google Flow** : https://vt.tiktok.com/YSJNBUb3EP/ — Deux architectures d'exception clonées et transformées en templates dans `references/creations/` :
   - **UNFOLD / iPhone Duo** (`references/creations/foldable-3d-occlusion-hero/guide.md`) : occlusion typographique `OPEN WIDE` derrière des pics rocheux détourés, 6 rochers flottants en parallaxe, téléphone pliable CSS 3D contrôlable au scroll et au drag direct + configurateur titane.
   - **Sen Brioche / Maison Crumb** (`references/creations/scroll-film-bakery-6-acts/guide.md`) : scroll-film 6 actes de 251 frames WebP HD sur `<canvas>` assemblées depuis 6 clips Google Flow (*Frames to Video*), inversion automatique en mode four sombre sur l'acte 05, cartes artisanales `FARINE / POUSSE / CUISSON` et panier coulissant FCFA.
+
+### 31/12/2026 — Stack Complète Vidéo & Sound Design IA (Lemo Opuscar + Melvynx 13 Skills + Earshot)
+- **@melvynx.dev — 3 outils pour sortir des vidéos montées & sonorisées avec Claude Code** : https://vt.tiktok.com/YSJBxmnCSX/ —
+  - **Lemo Opuscar** (`lemomo-ai/lemo-opuscar`, 34,8k ★) : anime dans 99 styles (tableau blanc, dessin animé, aquarelle…), écrit l'histoire, le storyboard, la voix off et la musique.
+  - **Melvynx Video Agent Skills** (`Melvynx/video-agent-skills`, MIT) : pack de 13 skills vidéo avec moteur de montage local (`short-editing`, `steal`, `studio-script`, `outliers`, `broll`, `studio-setup`) pour vraies animations et sous-titres.
+  - **Earshot** (`Leonxlnx/earshot`, MIT, 8,3k ★) : donne des oreilles à l'agent — écoute la timeline, pose le bon bruitage au bon moment (250+ sons locaux CPU) et fabrique sur mesure tout son manquant. Intégrés dans `references/modules/video-ai-skills/guide.md` et installés dans `~/.agents/skills/`.

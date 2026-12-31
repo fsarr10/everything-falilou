@@ -10,6 +10,9 @@
 | **Vidéo explicative Stickman en code** (storytelling animé, personnages bâtons, scènes) | `/directing-stickman-videos` | `simlpandordinary/directing-stickman-videos` (MIT) + `dsauce/stickman-kino` (MIT) | `directing-stickman-videos-SKILL.md` |
 | **Production vidéo complète (12 formats)** : `/reel`, `/ink-art`, `/animated-drawing`, `/backlot` | `/openmontage` | `OpenMontageInc/OpenMontage` (AGPL-3.0) | `openmontage-SKILL.md` |
 | **React / TypeScript → Vidéo programmatique** (pub app, data-viz animée, motion design) | `/remotion-video-creation` | `remotion-dev/skills` (voir `licenses/remotion-skills-LICENSE.txt`) | `remotion-video-creation-SKILL.md` |
+| **Film animé complet dans 99 styles** (tableau blanc, dessin animé, aquarelle, storyboard + voix off + musique) | `/lemo-opuscar` | `lemomo-ai/lemo-opuscar` (34,8k ★) | `lemo-opuscar-SKILL.md` |
+| **Moteur de montage vidéo local + 13 skills** (coupes silences, sous-titres dynamiques, `/steal`, `/studio-script`, `/broll`) | `/melvynx-short-editing` | `Melvynx/video-agent-skills` (MIT) | `melvynx-short-editing-SKILL.md` |
+| **Bruitages & synchro audio timeline** (250+ sons CPU local, synthèse sur mesure, `earshot timeline` / `measure` / `critique`) | `/earshot` & `/real-sound` | `Leonxlnx/earshot` (MIT, 8,3k ★) | `earshot-SKILL.md` |
 
 ## Sous-guides embarqués dans ce module
 
@@ -30,6 +33,18 @@
 ### 4. Remotion Video Creation (`remotion-dev/skills`)
 - `references/modules/video-ai-skills/remotion-video-creation-SKILL.md` — Bonnes pratiques officielles Remotion (audio, fonts, timing, `interpolate`, `spring`, rendu MP4).
 - `references/modules/video-ai-skills/remotion-create.md` — Création guidée de compositions Remotion prêtes à rendre.
+
+### 5. Lemo Opuscar (`lemomo-ai/lemo-opuscar`)
+- `references/modules/video-ai-skills/lemo-opuscar-SKILL.md` — Création de vidéos animées complètes en code dans **99 styles** (tableau blanc, dessin animé, aquarelle, blueprint, rétro, huile) avec scénario, storyboard, voix off et musique.
+
+### 6. Melvynx Video Agent Skills (`Melvynx/video-agent-skills`, MIT)
+- `references/modules/video-ai-skills/melvynx-short-editing-SKILL.md` — Moteur de montage local (Node + Chrome + FFmpeg + `whisper.cpp`) : coupe des silences, animations, sous-titres mot-à-mot et export `1080×1920`.
+- `references/modules/video-ai-skills/melvynx-steal-SKILL.md` — Rétro-ingénierie d'un Reel/TikTok de référence (rythme de coupes, style de sous-titres, repères audio).
+- `references/modules/video-ai-skills/melvynx-studio-script-SKILL.md` — Rédaction de scripts à forte rétention calés sur la voix du créateur (`voice.md`) avec hooks et repères visuels.
+
+### 7. Earshot (`Leonxlnx/earshot`, MIT)
+- `references/modules/video-ai-skills/earshot-SKILL.md` — Donne des « oreilles » à l'agent : analyse la timeline vidéo, pose le bon bruitage au frame exact (250+ sons procéduraux locaux sur CPU, ou synthèse sur mesure s'il manque un son) et vérifie la synchro (`peak_s`, `onset_s`).
+- `references/modules/video-ai-skills/earshot-real-sound-SKILL.md` — Sound design réaliste et assemblage de kits sonores (`kit.json`) calés sur les coupes.
 
 ## Quand combiner avec `video-motion-ads`
 - Utiliser `references/modules/video-motion-ads/guide.md` pour la direction artistique pub mobile (CashPilot, InDrive 2.0, KamiTolong) et les règles d'assemblage FFmpeg/Remotion.
