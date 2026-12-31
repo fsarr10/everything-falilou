@@ -19,6 +19,7 @@
 - references/modules/impeccable/guide.md : Finition UI sans binaire externe
 - references/modules/humanizer/guide.md : Suppression des 24 tics d'écriture IA (Wikipédia)
 - references/modules/marketing-seo-growth/guide.md : SEO Audit, AI SEO (GEO), Copywriting, Content Strategy & Pricing
+- references/modules/marketing-classics-7-frameworks/guide.md : 7 livres de marketing classiques (Positionnement, Viralité, Leads, $100M Offers)
 - references/modules/visualize-3d/guide.md : Coupes 3D interactives, Shorts Studio, Sprite Stacking & Scrolltide
 - references/modules/threejs-scroll-worlds/guide.md : Mondes WebGL au scroll (`scroll-conductor.js`)
 - references/modules/threejs-scene/guide.md : Starter Three.js

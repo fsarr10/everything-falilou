@@ -39,6 +39,7 @@
 - `references/modules/antialgorithm/guide.md` — Anti-cliché créatif (`mankidev/antialgorithm`, MIT) pour logos, affiches, noms & UI (`SKILL.md` inclus)
 - `references/modules/humanizer/guide.md` — Suppression des tics d'écriture IA (`blader/humanizer`, MIT, 24 motifs Wikipédia + `SKILL.md`)
 - `references/modules/marketing-seo-growth/guide.md` — SEO Audit, AI SEO (GEO), Copywriting, Content Strategy & Pricing (`coreyhaines31/marketingskills`, MIT)
+- `references/modules/marketing-classics-7-frameworks/guide.md` — Les 7 livres de marketing classiques en frameworks exécutables (Obviously Awesome, StoryBrand, Contagious, Made to Stick, Scorecard Marketing, Predictable Revenue, $100M Offers)
 - `references/modules/design-classics-9-frameworks/guide.md` — Les 9 frameworks classiques de design (Refactoring UI, On Web Typography, Don't Make Me Think, Don Norman, Apple HIG, Microinteractions, Top Design, Lean UX, Steve Jobs Review)
 - `references/modules/visualize-3d/guide.md` — Coupes 3D interactives (`Aaryan1524/Visualize`, MIT), Shorts Studio, Sprite Stacking & Scrolltide
 - `references/modules/agent-browser/guide.md` — Automatisation & vérification navigateur (`vercel-labs/agent-browser`, Apache-2.0)

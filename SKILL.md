@@ -18,7 +18,7 @@ description: Portable engineering & studio design toolkit (Awwwards, Zero-Vibeco
 | **Site niveau Awwwards, Direction artistique & Jury** | `references/modules/awwwards/guide.md` | `references/modules/motionsites-web-builder/guide.md` |
 | **Audit UI / « ça fait IA » (vibecodé)** | `references/modules/anti-vibecode/guide.md` | `references/web/audit-ai-design-slop/guide.md` |
 | **Logo SVG, Affiche ou Nom original** | `references/modules/antialgorithm/guide.md` | `references/creations/logo-design-svg/guide.md` |
-| **Copywriting humain, SEO, AI SEO (GEO) & Pricing** | `references/modules/marketing-seo-growth/guide.md` | `references/modules/humanizer/guide.md` |
+| **Copywriting humain, SEO, AI SEO (GEO), Pricing & 7 Livres Marketing** | `references/modules/marketing-seo-growth/guide.md` | `references/modules/marketing-classics-7-frameworks/guide.md` |
 | **Motion cinématique, GSAP, Lenis, 20 Styles & 10 Lois UX** | `references/animation/cinematic-gsap-lenis-et-scroll/guide.md` | `references/modules/gsap-toolbox/guide.md` |
 | **Site 3D Walk-In, Mur 360° & Coupes 3D** | `references/creations/walk-in-3d/guide.md` | `references/modules/visualize-3d/guide.md` |
 | **Pipeline 3D (Blender → glTF, LOD, Spline, Rive)** | `references/animation/pipeline-3d-web-et-moteurs/guide.md` | `references/modules/threejs-scene/guide.md` |
