@@ -50,6 +50,7 @@
 - `references/modules/threejs-scene/guide.md` — Starter Three.js
 - `references/modules/gsap-toolbox/guide.md` — Scripts Python & patterns GSAP
 - `references/modules/video-motion-ads/guide.md` — Montage vidéo, Remotion 60fps & FFmpeg
+- `references/modules/video-ai-skills/guide.md` — Pack 4 skills vidéo IA : HyperFrames (HTML→vidéo), Directing Stickman Videos, OpenMontage (12 formats) & Remotion Video Creation
 - `references/modules/quality-gate/guide.md` — Porte qualité (`quality-gate.sh`)
 - `references/modules/ecc-workflow/guide.md` — Workflow Everything Claude Code
 

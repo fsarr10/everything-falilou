@@ -16,7 +16,11 @@
 - **`coreyhaines31/marketingskills`** : `licenses/marketingskills-LICENSE.txt` (MIT — SEO Audit, AI SEO, Copywriting, Content Strategy)
 - **`Aaryan1524/Visualize`** : `licenses/visualize-LICENSE.txt` (MIT — coupes et explications 3D interactives)
 - **`vercel-labs/agent-browser`** : `licenses/agent-browser-LICENSE.txt` (Apache-2.0 — automatisation navigateur)
-- **`heygen-com/hyperframes`** : `licenses/hyperframes-LICENSE.txt` (Apache-2.0 — vidéo en code)
+- **`heygen-com/hyperframes`** : `licenses/hyperframes-LICENSE.txt` (Apache-2.0 — HTML vers vidéo, motion doctrine, seam-craft, cut-the-curve)
+- **`simlpandordinary/directing-stickman-videos`** : `licenses/directing-stickman-videos-LICENSE.txt` (MIT — vidéos stickman en code)
+- **`dsauce/stickman-kino`** : `licenses/stickman-kino-LICENSE.txt` (MIT — réalisation stickman kino)
+- **`OpenMontageInc/OpenMontage`** : `licenses/openmontage-LICENSE.txt` (AGPL-3.0 — production vidéo 12 formats)
+- **`remotion-dev/skills`** : `licenses/remotion-skills-LICENSE.txt` (skills officiels Remotion : `remotion-best-practices` & `remotion-create`)
 - **`juliobsz/skills`** : `licenses/juliobsz-skills-MIT.txt` (MIT — skills Awwwards Builder + Jury)
 - **`tponscr-debug/claude-skill-awwwards`** : aucune licence publiée dans le dépôt ; intégré pour usage personnel (Direction artistique `/awwwards`).
 

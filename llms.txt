@@ -24,6 +24,7 @@
 - references/modules/threejs-scene/guide.md : Starter Three.js
 - references/modules/gsap-toolbox/guide.md : Scripts & patterns GSAP
 - references/modules/video-motion-ads/guide.md : Pub, Remotion 60fps, FFmpeg, HyperFrames & Lemo-Opuscar
+- references/modules/video-ai-skills/guide.md : Pack 4 skills vidéo IA (HyperFrames, Directing Stickman Videos, OpenMontage, Remotion)
 - references/modules/agent-browser/guide.md : Automatisation & vérification navigateur
 - references/modules/blood-lang/guide.md : Langage Blood v0.0.26
 - references/modules/quality-gate/guide.md : Porte qualité automatisée (`quality-gate.sh`)

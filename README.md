@@ -34,7 +34,7 @@ La plupart des agents IA produisent par défaut des interfaces génériques (« 
 |---|---|---|
 | **FallouTech V2** | Mur cylindrique 360° WebGL 2, sol carrelé réfléchissant, personnage 3D anime articulé (3 poses + fil SVG) | [v2.falloutech.site](https://v2.falloutech.site) |
 | **FallouTech Studio** | Hero studio émeraude, suivi du regard 360°, plongée caméra MacBook au scroll, mobile 60 fps | [falloutech.site](https://falloutech.site) |
-| **Alioune ABN** | Direction artistique forte, parcours interactif, fluidité éditoriale | [abn-topaz.vercel.app](https://aliouneabn.site) |
+| **Alioune ABN** | Direction artistique forte, parcours interactif, fluidité éditoriale | [abn-topaz.vercel.app](https://abn-topaz.vercel.app) |
 | **SenLudo** | Jeu multijoueur temps réel Web & Android, 1v1 classé & Pass & Play | [senludo.com](https://www.senludo.com) |
 
 ---

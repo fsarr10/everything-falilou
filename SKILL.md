@@ -24,7 +24,7 @@ description: Portable engineering & studio design toolkit (Awwwards, Zero-Vibeco
 | **Pipeline 3D (Blender → glTF, LOD, Spline, Rive)** | `references/animation/pipeline-3d-web-et-moteurs/guide.md` | `references/modules/threejs-scene/guide.md` |
 | **Boutique luxe showroom, Hero Studio & App Mobile** | `references/creations/boutique-luxe-showroom/guide.md` | `references/creations/mobile-et-nav/guide.md` |
 | **Dashboard Data-Viz, Onboarding & Checkout SaaS** | `references/creations/saas-dataviz-et-conversion/guide.md` | `references/web/performance-optimization/guide.md` |
-| **Vidéo pub, Motion Design & Reels (Remotion/FFmpeg)** | `references/modules/video-motion-ads/guide.md` | `references/tiktok/motion-3d-and-video.md` |
+| **Vidéo pub, Motion Design & Reels (HyperFrames/Remotion/OpenMontage/Stickman)** | `references/modules/video-motion-ads/guide.md` | `references/modules/video-ai-skills/guide.md` |
 | **Spec, TDD, implémentation & livraison** | `references/code/spec-driven-development/guide.md` | `references/modules/quality-gate/guide.md` |
 | **Bug difficile ou simplification de code** | `references/code/diagnosing-bugs/guide.md` | `references/code/code-simplification/guide.md` |
 | **Sécurité, OWASP & Threat Model** | `references/packs/securite-et-audit.md` | `references/code/security-and-hardening/guide.md` |
