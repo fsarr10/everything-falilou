@@ -41,6 +41,8 @@
 - `references/modules/marketing-seo-growth/guide.md` — SEO Audit, AI SEO (GEO), Copywriting, Content Strategy & Pricing (`coreyhaines31/marketingskills`, MIT)
 - `references/modules/marketing-classics-7-frameworks/guide.md` — Les 7 livres de marketing classiques en frameworks exécutables (Obviously Awesome, StoryBrand, Contagious, Made to Stick, Scorecard Marketing, Predictable Revenue, $100M Offers)
 - `references/modules/design-classics-9-frameworks/guide.md` — Les 9 frameworks classiques de design (Refactoring UI, On Web Typography, Don't Make Me Think, Don Norman, Apple HIG, Microinteractions, Top Design, Lean UX, Steve Jobs Review)
+- `references/modules/color-typography-styles-playbook/guide.md` — Règle 60-30-10, Loi de l'Accent Unique (6 palettes), 6 règles anti-ennui (*How to Fix a Boring Design*) & 21 Styles Graphiques
+- `references/modules/app-legal-compliance-20/guide.md` — Checklist légale des 20 points obligatoires avant de publier une app mobile, un SaaS ou un e-commerce
 - `references/modules/visualize-3d/guide.md` — Coupes 3D interactives (`Aaryan1524/Visualize`, MIT), Shorts Studio, Sprite Stacking & Scrolltide
 - `references/modules/agent-browser/guide.md` — Automatisation & vérification navigateur (`vercel-labs/agent-browser`, Apache-2.0)
 - `references/modules/blood-lang/guide.md` — Langage Blood (`anomalyco/blood`, MIT) : syntaxe `v0.0.26`, services `needs`/`provide`, property testing, CLI & référence officielle (`SKILL.md`)

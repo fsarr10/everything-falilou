@@ -14,6 +14,8 @@
 - references/modules/anti-vibecode/guide.md : 43 signes vibecodés + scanner (`references/modules/anti-vibecode/scripts/scan.mjs`)
 - references/modules/antialgorithm/guide.md : Anti-cliché créatif pour logos, affiches, noms & UI
 - references/modules/design-classics-9-frameworks/guide.md : 9 frameworks classiques UI/UX (Refactoring UI à Steve Jobs Review)
+- references/modules/color-typography-styles-playbook/guide.md : Règle 60-30-10, Accent Unique, 6 règles anti-ennui & 21 Styles Design
+- references/modules/app-legal-compliance-20/guide.md : Checklist légale 20 points avant lancement App/SaaS
 - references/modules/ui-ux-pro-max/guide.md : Moteur BM25 design system (`references/modules/ui-ux-pro-max/scripts/search.py`)
 - references/modules/hallmark/guide.md : Direction artistique & gates visuels
 - references/modules/impeccable/guide.md : Finition UI sans binaire externe

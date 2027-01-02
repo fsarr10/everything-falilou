@@ -478,3 +478,11 @@ Claude (12), GitHub (4), Claude Code (4), CSS (4), Figma (4), React (4), Framer 
 - **@murphmaxxing — 20 détails UI des meilleures apps (`murphmaxxing.com/vault`)** : https://vt.tiktok.com/ZSt6dnKe9/ — Skeleton loaders fluides, **Amazon safe triangle** (zone triangulaire de tolérance curseur sur les menus déroulants pour éviter la fermeture accidentelle), micro-états et transitions soignées.
 - **@fraxbit — Site web pour entreprise de construction / BTP** : https://vt.tiktok.com/ZSt62C3qt/ — Direction industrielle propre, réalisations structurées, preuves terrain et CTA devis direct.
 - **@vertexstudio.ci — Positionnement studio créatif (qualité agence & prix compétitif)** : https://vt.tiktok.com/ZStjKGwWV/ — Présentation directe d’offre orientée valeur perçue et qualité visuelle.
+
+
+### 02/01/2027 — Couleurs (60-30-10 & Accent Unique), 6 Lois Anti-Ennui, 21 Styles & Conformité Légale 20 Points
+- **@aletmp — Règle 60-30-10** : https://vt.tiktok.com/YSJmBV8EaU/ — 60 % fond, 30 % texte/nav/produit, 10 % accent fort (palettes *Fog grey · Ocean teal · Coral*, *Ink navy · Mint · Hot pink*, *Butter cream · Plum · Spring green*).
+- **@marcelodesignx & @charles.unemployed — Loi de l'Accent Unique** : https://vt.tiktok.com/YSJHKKVBGL/ & https://vt.tiktok.com/YSJaU2rPxv/ — Ajouter 1 seule couleur d'accent vive sur 2 neutres/base transforme instantanément une page plate (*Noir+Cyan→Magenta*, *Dune Ochre+Deep Umber→Turquoise*, *Indigo Black+Bone→Amber*).
+- **@joytheuiuxguy — 6 règles *How to Fix a Boring Design*** : https://vt.tiktok.com/YSJmBWpUnh/ — Hiérarchie claire, fort contraste, typo forte, respiration, casser le motif intentionnellement, donner un vrai visuel à regarder.
+- **@benocds — 21 Design Styles** : https://vt.tiktok.com/YSJm4YQr9L/ — Liste de 21 directions graphiques nommées. Intégrés dans `references/modules/color-typography-styles-playbook/guide.md`.
+- **@cooked_dev_ — 20 points légaux avant de lancer une app/SaaS** : https://vt.tiktok.com/YSJHKKVkdk/ — Privacy, ToS, Refund, Cookie consent, minimisation, audit SDK, zéro dark pattern, suppression compte/données. Intégré dans `references/modules/app-legal-compliance-20/guide.md`.
