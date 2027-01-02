@@ -13,6 +13,7 @@
 | **Film animé complet dans 99 styles** (tableau blanc, dessin animé, aquarelle, storyboard + voix off + musique) | `/lemo-opuscar` | `lemomo-ai/lemo-opuscar` (34,8k ★) | `lemo-opuscar-SKILL.md` |
 | **Moteur de montage vidéo local + 13 skills** (coupes silences, sous-titres dynamiques, `/steal`, `/studio-script`, `/broll`) | `/melvynx-short-editing` | `Melvynx/video-agent-skills` (MIT) | `melvynx-short-editing-SKILL.md` |
 | **Bruitages & synchro audio timeline** (250+ sons CPU local, synthèse sur mesure, `earshot timeline` / `measure` / `critique`) | `/earshot` & `/real-sound` | `Leonxlnx/earshot` (MIT, 8,3k ★) | `earshot-SKILL.md` |
+| **Vidéo de lancement produit auto depuis le code** (15–25 s, 7 tons, storyboard + HyperFrames + poster frame 0 + texte de post) | `/brag` | `latent-spaces/brag` (MIT, 25,4k ★) | `brag-SKILL.md` |
 
 ## Sous-guides embarqués dans ce module
 
@@ -45,6 +46,9 @@
 ### 7. Earshot (`Leonxlnx/earshot`, MIT)
 - `references/modules/video-ai-skills/earshot-SKILL.md` — Donne des « oreilles » à l'agent : analyse la timeline vidéo, pose le bon bruitage au frame exact (250+ sons procéduraux locaux sur CPU, ou synthèse sur mesure s'il manque un son) et vérifie la synchro (`peak_s`, `onset_s`).
 - `references/modules/video-ai-skills/earshot-real-sound-SKILL.md` — Sound design réaliste et assemblage de kits sonores (`kit.json`) calés sur les coupes.
+
+### 8. Brag (`latent-spaces/brag`, MIT)
+- `references/modules/video-ai-skills/brag-SKILL.md` — Inspecte directement le code d'un projet, rédige le storyboard de lancement (`15–25 s`, 7 tons dont `polished`, `app-store`, `cinematic`, `chaotic`), compose et rend la vidéo via **HyperFrames** (HTML/CSS/GSAP → MP4 avec musique & SFX), choisit le meilleur poster en frame 0 et rédige le texte prêt à publier.
 
 ## Quand combiner avec `video-motion-ads`
 - Utiliser `references/modules/video-motion-ads/guide.md` pour la direction artistique pub mobile (CashPilot, InDrive 2.0, KamiTolong) et les règles d'assemblage FFmpeg/Remotion.
